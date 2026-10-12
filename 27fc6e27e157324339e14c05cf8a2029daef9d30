@@ -16,6 +16,24 @@
       "message": "Update",
       "revId": "27fc6e27e157324339e14c05cf8a2029daef9d30",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1ee78983_cd15c161",
+        "filename": "proprietary-files-thermal-engine.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 32811
+      },
+      "writtenOn": "2026-10-12T17:11:10Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "55a5fc83_9606abf6",
+      "revId": "27fc6e27e157324339e14c05cf8a2029daef9d30",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
